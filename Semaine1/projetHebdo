@@ -1,0 +1,20 @@
+{
+    "target": "192.168.1.11",
+    "start_port": 20,
+    "end_port": 443,
+    "scan_start": "2025-04-15 13:30:48.301255",
+    "scan_end": "2025-04-15 13:30:53.429276",
+    "scan_duration": "0:00:05.128021",
+    "open_ports": [
+        {
+            "port": 139,
+            "service": "Unknown service",
+            "status": "open"
+        },
+        {
+            "port": 135,
+            "service": "Unknown service",
+            "status": "open"
+        }
+    ]
+}
